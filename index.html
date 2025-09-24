@@ -1,0 +1,278 @@
+<!--
+  File: index.html
+  A minimal, single-file responsive portfolio for Umang (customize and then push to GitHub).
+
+  How to use:
+    1. Edit this file to add your real project links, descriptions, and social profiles.
+    2. Save as index.html in your project folder.
+    3. Create a GitHub repository (e.g. "portfolio").
+    4. Run these commands inside the folder:
+
+       git init
+       git add .
+       git commit -m "Initial portfolio"
+       git branch -M main
+       git remote add origin https://github.com/<your-username>/<repo-name>.git
+       git push -u origin main
+
+    Replace <your-username> and <repo-name> with your GitHub username and repository name.
+-->
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Umang Singhal — Portfolio</title>
+    <meta name="description" content="Umang Singhal — Web Developer. HTML, CSS, JavaScript, and DSA in C++." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0f1724;
+            --card: #0b1220;
+            --muted: #94a3b8;
+            --accent: #7c3aed;
+            --glass: rgba(255, 255, 255, 0.04)
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, Arial, sans-serif;
+            background: linear-gradient(180deg, #071024 0%, #071026 60%);
+            color: #e6eef8
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 36px auto;
+            padding: 28px
+        }
+
+        header {
+            display: flex;
+            gap: 18px;
+            align-items: center
+        }
+
+        .avatar {
+            width: 88px;
+            height: 88px;
+            border-radius: 18px;
+            flex-shrink: 0;
+            background: linear-gradient(135deg, var(--accent), #06b6d4);
+            display: grid;
+            place-items: center;
+            font-weight: 800;
+            color: white
+        }
+
+        h1 {
+            margin: 0;
+            font-size: 1.6rem
+        }
+
+        .role {
+            color: var(--muted);
+            margin-top: 6px
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: 14px;
+            padding: 18px;
+            margin-top: 18px;
+            box-shadow: 0 6px 18px rgba(2, 6, 23, 0.6)
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 320px;
+            gap: 18px
+        }
+
+        .section {
+            margin-bottom: 14px
+        }
+
+        .projects .project {
+            padding: 14px;
+            border-radius: 10px;
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.02), rgba(255, 255, 255, 0.01));
+            margin-bottom: 10px
+        }
+
+        .project h3 {
+            margin: 0 0 6px 0
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px
+        }
+
+        .skill {
+            padding: 6px 10px;
+            border-radius: 999px;
+            background: var(--glass);
+            color: var(--muted);
+            font-size: 0.85rem
+        }
+
+        .contact a {
+            color: var(--accent);
+            text-decoration: none
+        }
+
+        footer {
+            color: var(--muted);
+            text-align: center;
+            margin-top: 26px;
+            font-size: 0.9rem
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 8px 12px;
+            border-radius: 8px;
+            background: linear-gradient(90deg, var(--accent), #06b6d4);
+            color: #021022;
+            font-weight: 600;
+            text-decoration: none
+        }
+
+        @media (max-width:900px) {
+            .grid {
+                grid-template-columns: 1fr
+            }
+
+            .avatar {
+                width: 72px;
+                height: 72px
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="avatar">U</div>
+            <div>
+                <h1>Umang Singhal</h1>
+                <div class="role">Web Developer — HTML · CSS · JavaScript &nbsp;•&nbsp; DSA (C++)</div>
+            </div>
+            <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+                <a class="btn" href="#projects">Projects</a>
+                <a class="btn" href="#contact">Contact</a>
+            </div>
+        </header>
+
+        <div class="grid" style="margin-top:20px">
+            <main>
+                <section class="card section about">
+                    <h2 style="margin-top:0">About</h2>
+                    <p>Hi — I'm Umang, a B.Tech CSE student who builds responsive websites and practices competitive
+                        programming. I enjoy converting designs into fast, accessible frontends and solving algorithmic
+                        problems in C++.</p>
+                    <p><strong>Currently:</strong> Learning new web patterns, participating in hackathons and coding
+                        events.</p>
+                </section>
+
+                <section id="projects" class="card section projects">
+                    <h2 style="margin-top:0">Selected Projects</h2>
+
+                    <article class="project">
+                        <h3>Portfolio Website <small style="color:var(--muted);font-weight:600">&middot;
+                                frontend</small></h3>
+                        <p class="muted">A responsive single-page portfolio built with vanilla HTML/CSS/JS. Customize
+                            and deploy to GitHub Pages.</p>
+                        <p style="margin:6px 0"><a href="#" target="_blank">View project</a> &nbsp;•&nbsp; <span
+                                style="color:var(--muted)">Tech:</span> HTML · CSS · JS</p>
+                    </article>
+
+                    <article class="project">
+                        <h3>Hackathon Submission <small style="color:var(--muted);font-weight:600">&middot; team</small>
+                        </h3>
+                        <p>Worked on the frontend and integration for a student-mental-health web app. Focused on UI and
+                            accessibility.</p>
+                        <p style="margin:6px 0"><a href="#" target="_blank">View repo</a> &nbsp;•&nbsp; <span
+                                style="color:var(--muted)">Tech:</span> HTML · CSS · JS · Firebase</p>
+                    </article>
+
+                    <article class="project">
+                        <h3>Algorithm Practice (DSA) <small style="color:var(--muted);font-weight:600">&middot;
+                                personal</small></h3>
+                        <p>Collection of solved problems in C++. Includes explanations and code snippets for common
+                            patterns.</p>
+                        <p style="margin:6px 0"><a href="#" target="_blank">Code snippets</a> &nbsp;•&nbsp; <span
+                                style="color:var(--muted)">Tech:</span> C++</p>
+                    </article>
+
+                </section>
+
+                <section class="card section skills">
+                    <h2 style="margin-top:0">Skills</h2>
+                    <div class="skills">
+                        <span class="skill">HTML</span>
+                        <span class="skill">CSS</span>
+                        <span class="skill">JavaScript</span>
+                        <span class="skill">Responsive Design</span>
+                        <span class="skill">C++ (DSA)</span>
+                        <span class="skill">Git & GitHub</span>
+                    </div>
+                </section>
+
+            </main>
+
+            <aside>
+                <div class="card section contact">
+                    <h3 style="margin-top:0">Contact</h3>
+                    <p>If you'd like to connect, email me:</p>
+                    <p><a href="mailto:umangsinghal2007@gmail.com">umangsinghal2007@gmail.com</a></p>
+
+                    <h4 style="margin-bottom:6px">Quick links</h4>
+                    <p style="margin:6px 0"><a href="#">GitHub</a> &nbsp;•&nbsp; <a href="#">LinkedIn</a> &nbsp;•&nbsp;
+                        <a href="#">Resume (PDF)</a></p>
+
+                    <div style="margin-top:10px">
+                        <a class="btn" href="mailto:umangsinghal2007@gmail.com">Email Me</a>
+                    </div>
+                </div>
+
+                <div class="card section">
+                    <h4 style="margin-top:0">Availability</h4>
+                    <p class="muted">Open to freelance projects, internships, and collaborations. Participate in
+                        hackathons and coding events.</p>
+                </div>
+            </aside>
+        </div>
+
+        <footer>
+            Built with ❤️ • Customize this file and push to GitHub Pages.
+        </footer>
+    </div>
+
+    <script>
+        // Small helper: replace placeholder links with '#' if left empty
+        document.querySelectorAll('a').forEach(a => {
+            if (!a.href || a.getAttribute('href') === '#') {
+                // keep as-is for editing
+            }
+        });
+    </script>
+</body>
+
+</html>
